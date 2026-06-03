@@ -1,0 +1,72 @@
+export const COE_OVERVIEW = {
+  title: "Centre of Excellence",
+  subtitle: "Building Capabilities. Driving Innovation. Delivering Results.",
+  description:
+    "Our Centre of Excellence (CoE) is TechNova's flagship capability-building arm. We go beyond traditional staffing to create lasting impact through structured programs, expert-led initiatives, and client-centric frameworks that accelerate technology adoption and talent development.",
+};
+
+export const COE_PILLARS = [
+  {
+    id: "training-coaching",
+    title: "Training & Coaching",
+    path: "/centre-of-excellence/training-coaching",
+    icon: "GraduationCap",
+    color: "blue",
+    summary: "Industry-leading training programs and personalized coaching for IT professionals and teams.",
+    highlights: ["Instructor-Led Training", "1:1 Coaching Sessions", "Online Learning Paths", "Certification Prep"],
+  },
+  {
+    id: "placement",
+    title: "Placement",
+    path: "/centre-of-excellence/placement",
+    icon: "Briefcase",
+    color: "orange",
+    summary: "Strategic placement services that match the right talent to the right opportunity every time.",
+    highlights: ["Job Matching AI", "Career Counseling", "Interview Coaching", "Resume Optimization"],
+  },
+  {
+    id: "acceleration",
+    title: "Acceleration",
+    path: "/centre-of-excellence/acceleration",
+    icon: "Zap",
+    color: "blue",
+    summary: "Rapid capability-building programs that fast-track skills and team performance at scale.",
+    highlights: ["Bootcamp Programs", "Hackathons", "Sprint Sprints", "Innovation Labs"],
+  },
+  {
+    id: "tailored-solution",
+    title: "Tailored Solution",
+    path: "/centre-of-excellence/tailored-solution",
+    icon: "Settings",
+    color: "orange",
+    summary: "Bespoke workforce and technology solutions designed uniquely around your organization's needs.",
+    highlights: ["Custom Curricula", "Role-Specific Programs", "Workflow Integration", "Ongoing Evaluation"],
+  },
+  {
+    id: "technical-excellence",
+    title: "Technical Excellence",
+    path: "/centre-of-excellence/technical-excellence",
+    icon: "Code",
+    color: "blue",
+    summary: "Elevating engineering and technical standards through best practices, standards, and review frameworks.",
+    highlights: ["Code Reviews", "Architecture Audits", "DevOps Maturity", "Quality Frameworks"],
+  },
+  {
+    id: "reliable-support",
+    title: "Reliable Support",
+    path: "/centre-of-excellence/reliable-support",
+    icon: "HeadphonesIcon",
+    color: "orange",
+    summary: "Dependable, always-on support structures that keep your teams and projects running at peak performance.",
+    highlights: ["24/7 Help Desk", "Dedicated Account Managers", "SLA-Backed Delivery", "Escalation Frameworks"],
+  },
+  {
+    id: "client-centric-approach",
+    title: "Client-Centric Approach",
+    path: "/centre-of-excellence/client-centric-approach",
+    icon: "Heart",
+    color: "blue",
+    summary: "Every engagement is built around your unique goals, culture, and long-term success.",
+    highlights: ["Quarterly Business Reviews", "Customized Reporting", "Advisory Board Access", "Feedback Loops"],
+  },
+];
